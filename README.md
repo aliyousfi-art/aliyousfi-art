@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="samurai2.gif" alt="Ali Yousfi" width="100%">
-</p>
-
 Hi, I'm Ali. I work as an AI project lead (apprenticeship) while finishing a developer and AI degree at Campus Numérique, in the French Alps.
 
 Most days I build small tools with LLMs, ship web apps, and learn something new along the way.
